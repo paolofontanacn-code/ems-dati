@@ -1,4 +1,4 @@
-# Ultimo addestramento - 29/11/2026 17:30
+# Ultimo addestramento - 29/11/2026 23:53
 
 Dati: 7068 quarti d'ora su 77 giorni (2026-09-12 - 2026-11-28).
 

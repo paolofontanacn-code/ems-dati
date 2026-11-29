@@ -166,5 +166,61 @@
    "oltre 12h": "italia_meteo_arpae_icon_2i"
   },
   "correzione_ultime_letture": 1.0
+ },
+ {
+  "ora": "2026-11-29T23:53+01:00",
+  "dati_fino_a": "2026-11-29T23:30+01:00",
+  "soc_kwh": 30.0,
+  "modo": "tou",
+  "nome_modo": "TOU",
+  "atteso_eur": 16.782,
+  "punteggi_semi": {
+   "lineare - Third-party": 16.679,
+   "lineare - TOU": 16.32,
+   "Fully fed to grid": 11.893,
+   "fuzzy - Third-party": 14.391,
+   "fuzzy - TOU": 14.475,
+   "piano precedente": 16.781
+  },
+  "fine_calcoli": "2026-11-29T23:53:46+01:00",
+  "stabilita": {
+   "guadagno_eur": 0.001,
+   "soglia_eur": 0.1,
+   "ricavo_4h_piano_spedito_eur": 0.0,
+   "cambio": false,
+   "motivo": "guadagno sotto la soglia: per le prossime 4 ore resta il piano spedito"
+  },
+  "generazioni": 417,
+  "valutazioni": 50160,
+  "secondi": 9.9,
+  "pd_atteso_eur": 16.508,
+  "pd_secondi": 0.06,
+  "pd_soc_kwh": 29.03,
+  "pd_ora": "29/11 23:30-08:00 Third-party fermo",
+  "ore_prezzo_previsto": 0,
+  "theta": {
+   "valore_finale": 1.4315,
+   "k_scenari": 2.0795,
+   "peso_lati": 0.0454,
+   "costo_cambio": 0.1665,
+   "fz_basso": 0.0772,
+   "fz_alto": 0.681,
+   "fz_scarica": 1.4227
+  },
+  "orizzonte_fino_a": "2026-12-01T00:00+01:00",
+  "previsione_kwh": 24.37,
+  "modelli": [
+   "ecmwf_ifs025",
+   "icon_seamless",
+   "italia_meteo_arpae_icon_2i",
+   "meteofrance_seamless"
+  ],
+  "modelli_errore": {},
+  "modello_per_orizzonte": {
+   "0-2h": "italia_meteo_arpae_icon_2i",
+   "2-12h": "italia_meteo_arpae_icon_2i",
+   "oltre 12h": "italia_meteo_arpae_icon_2i"
+  },
+  "correzione_ultime_letture": 1.0
  }
 ]
