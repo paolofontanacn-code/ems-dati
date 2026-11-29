@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T00:59:34+01:00",
+ "aggiornato": "2026-11-29T08:13:51+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -309,7 +309,7 @@
  "oggi": "2026-11-29",
  "piano": "2026-11-29",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 28/11/2026 23:58:51 UTC",
+  "Controllo di rete del giro su GitHub - 29/11/2026 07:13:03 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -346,10 +346,6 @@
   "202610"
  ],
  "registro": [
-  "2026-11-24 21:51:52  Token Huawei rinnovato.",
-  "2026-11-24 21:51:59  GitHub: rigioco 2026-11-24 11:00:00 -> 2026-11-24 21:30:00 (126 letture dallo storico)",
-  "2026-11-24 13:30:00  Prezzi GME del 20261125 salvati: 24 ore, NORD da 0.2158 a 0.3050 EUR/kWh, con quarti d'ora",
-  "2026-11-24 13:30:00  Richiesta delle previsioni di 20261125 inviata a GitHub",
   "2026-11-24 14:00:00  GitHub: inviati 2 file",
   "2026-11-24 21:00:00  Piano della sera per 20261125 salvato",
   "2026-11-25 05:07:03  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
@@ -425,6 +421,10 @@
   "2026-11-28 19:15:00  Previsioni di GitHub per 20261129 non accettate (non migliore del Mango): uso le mie",
   "2026-11-28 19:30:00  Piano della sera per 20261129 salvato",
   "2026-11-29 00:00:00  Giorno 20261128 chiuso: costo netto condizione 0 3.65 EUR, condizione 1 (reale) 3.70 EUR; beneficio sulla 1: C2 -0.13, C3 0.08 EUR",
-  "2026-11-29 00:00:00  GitHub: inviati 11 file"
+  "2026-11-29 00:00:00  GitHub: inviati 11 file",
+  "2026-11-29 08:13:09  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-11-29 08:13:10  Token Huawei rinnovato.",
+  "2026-11-29 08:13:14  GitHub: rigioco 2026-11-29 00:35:00 -> 2026-11-29 07:50:00 (87 letture dallo storico)",
+  "2026-11-29 04:00:00  Coefficienti da GitHub: non applicati: non accettato"
  ]
 }
