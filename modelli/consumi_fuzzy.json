@@ -1,14 +1,14 @@
 {
  "revisione": "R07",
- "aggiornato": "2026-11-29T23:53+01:00",
+ "aggiornato": "2026-11-30T05:10+01:00",
  "verifica": {
   "giorni": 7,
-  "mae_fuzzy": 684.1,
-  "mae_mango": 694.5,
-  "mae_ml": 705.2,
-  "scelta": "previsioni del Mango",
-  "accettata": false,
-  "motivo": "non migliore del Mango"
+  "mae_fuzzy": 689.6,
+  "mae_mango": 711.8,
+  "mae_ml": 715.6,
+  "scelta": "logica fuzzy",
+  "accettata": true,
+  "motivo": "migliore delle previsioni del Mango"
  },
  "parametri": {
   "inerzia_ore": 48,
@@ -20,137 +20,124 @@
    "inerzia_ore": 3,
    "oblio": 0.98,
    "ritardi": false,
-   "mae_w": 689.1
+   "mae_w": 704.7
   },
   {
    "inerzia_ore": 3,
    "oblio": 0.98,
    "ritardi": true,
-   "mae_w": 685.9
+   "mae_w": 702.8
   },
   {
    "inerzia_ore": 3,
    "oblio": 0.995,
    "ritardi": false,
-   "mae_w": 690.9
+   "mae_w": 707.5
   },
   {
    "inerzia_ore": 3,
    "oblio": 0.995,
    "ritardi": true,
-   "mae_w": 687.3
+   "mae_w": 705.0
   },
   {
    "inerzia_ore": 6,
    "oblio": 0.98,
    "ritardi": false,
-   "mae_w": 689.0
+   "mae_w": 702.3
   },
   {
    "inerzia_ore": 6,
    "oblio": 0.98,
    "ritardi": true,
-   "mae_w": 685.8
+   "mae_w": 700.3
   },
   {
    "inerzia_ore": 6,
    "oblio": 0.995,
    "ritardi": false,
-   "mae_w": 690.3
+   "mae_w": 703.3
   },
   {
    "inerzia_ore": 6,
    "oblio": 0.995,
    "ritardi": true,
-   "mae_w": 687.1
+   "mae_w": 701.2
   },
   {
    "inerzia_ore": 12,
    "oblio": 0.98,
    "ritardi": false,
-   "mae_w": 687.6
+   "mae_w": 698.5
   },
   {
    "inerzia_ore": 12,
    "oblio": 0.98,
    "ritardi": true,
-   "mae_w": 684.4
+   "mae_w": 696.4
   },
   {
    "inerzia_ore": 12,
    "oblio": 0.995,
    "ritardi": false,
+   "mae_w": 700.2
+  },
+  {
+   "inerzia_ore": 12,
+   "oblio": 0.995,
+   "ritardi": true,
+   "mae_w": 698.1
+  },
+  {
+   "inerzia_ore": 24,
+   "oblio": 0.98,
+   "ritardi": false,
+   "mae_w": 695.2
+  },
+  {
+   "inerzia_ore": 24,
+   "oblio": 0.98,
+   "ritardi": true,
+   "mae_w": 693.0
+  },
+  {
+   "inerzia_ore": 24,
+   "oblio": 0.995,
+   "ritardi": false,
+   "mae_w": 697.9
+  },
+  {
+   "inerzia_ore": 24,
+   "oblio": 0.995,
+   "ritardi": true,
+   "mae_w": 696.0
+  },
+  {
+   "inerzia_ore": 48,
+   "oblio": 0.98,
+   "ritardi": false,
+   "mae_w": 690.8
+  },
+  {
+   "inerzia_ore": 48,
+   "oblio": 0.98,
+   "ritardi": true,
    "mae_w": 689.6
   },
   {
-   "inerzia_ore": 12,
-   "oblio": 0.995,
-   "ritardi": true,
-   "mae_w": 686.5
-  },
-  {
-   "inerzia_ore": 24,
-   "oblio": 0.98,
-   "ritardi": false,
-   "mae_w": 687.7
-  },
-  {
-   "inerzia_ore": 24,
-   "oblio": 0.98,
-   "ritardi": true,
-   "mae_w": 684.4
-  },
-  {
-   "inerzia_ore": 24,
-   "oblio": 0.995,
-   "ritardi": false,
-   "mae_w": 690.0
-  },
-  {
-   "inerzia_ore": 24,
-   "oblio": 0.995,
-   "ritardi": true,
-   "mae_w": 687.0
-  },
-  {
-   "inerzia_ore": 48,
-   "oblio": 0.98,
-   "ritardi": false,
-   "mae_w": 686.7
-  },
-  {
-   "inerzia_ore": 48,
-   "oblio": 0.98,
-   "ritardi": true,
-   "mae_w": 684.1
-  },
-  {
    "inerzia_ore": 48,
    "oblio": 0.995,
    "ritardi": false,
-   "mae_w": 689.4
+   "mae_w": 694.4
   },
   {
    "inerzia_ore": 48,
    "oblio": 0.995,
    "ritardi": true,
-   "mae_w": 686.9
+   "mae_w": 693.3
   }
  ],
  "storico": [
-  {
-   "quando": "2026-11-15T01:33+01:00",
-   "giorni": 7,
-   "mae_fuzzy": 600.9,
-   "mae_mango": 636.3,
-   "mae_ml": 680.5,
-   "scelta": "logica fuzzy",
-   "accettata": true,
-   "motivo": "migliore delle previsioni del Mango",
-   "inerzia_ore": 3,
-   "oblio": 0.995,
-   "ritardi": false
-  },
   {
    "quando": "2026-11-15T02:03+01:00",
    "giorni": 7,
@@ -4050,45 +4037,58 @@
    "inerzia_ore": 48,
    "oblio": 0.98,
    "ritardi": true
+  },
+  {
+   "quando": "2026-11-30T05:10+01:00",
+   "giorni": 7,
+   "mae_fuzzy": 689.6,
+   "mae_mango": 711.8,
+   "mae_ml": 715.6,
+   "scelta": "logica fuzzy",
+   "accettata": true,
+   "motivo": "migliore delle previsioni del Mango",
+   "inerzia_ore": 48,
+   "oblio": 0.98,
+   "ritardi": true
   }
  ],
  "incidenze": {
   "riscaldamento_w_per_temperatura_efficace": {
    "-5.0": 0.0,
-   "0.0": 1.0,
-   "5.0": 353.1,
-   "10.0": 205.9,
-   "15.0": 70.7,
-   "20.0": 5.9
+   "0.0": 34.1,
+   "5.0": 384.5,
+   "10.0": 215.3,
+   "15.0": 74.6,
+   "20.0": 7.1
   },
   "ore_dei_giorni_prima_w": {
    "giorno_prima": {
-    "300.0": 88.9,
-    "800.0": 245.5,
-    "1500.0": 185.1,
-    "2500.0": 228.6
+    "300.0": 94.3,
+    "800.0": 231.2,
+    "1500.0": 188.7,
+    "2500.0": 242.9
    },
    "settimana_prima": {
-    "300.0": 111.6,
-    "800.0": 166.4,
-    "1500.0": 208.4,
-    "2500.0": 261.6
+    "300.0": 116.7,
+    "800.0": 168.6,
+    "1500.0": 206.7,
+    "2500.0": 265.2
    }
   },
   "acqua_calda_kwh_giorno_per_temperatura": {
-   "0.0": 6.12,
-   "10.0": 2.41,
-   "20.0": 1.18
+   "0.0": 5.79,
+   "10.0": 2.27,
+   "20.0": 1.23
   },
   "pregresso_w_per_rapporto_giorno_prima": {
-   "0.7": 194.9,
-   "1.0": 271.3,
-   "1.3": 281.9
+   "0.7": 200.2,
+   "1.0": 279.6,
+   "1.3": 277.4
   },
   "comportamento_kwh_giorno": {
-   "lavoro": 2.17,
-   "sabato": 4.67,
-   "festa": 4.19
+   "lavoro": 2.07,
+   "sabato": 4.58,
+   "festa": 4.43
   },
   "nota": "valori medi delle regole; la separazione tra le parti e' una stima (c'e' solo il consumo totale)"
  },
@@ -4719,34 +4719,45 @@
    "indice_vs_settimana_prima": 0.01,
    "indice_vs_mango_media7": 0.025,
    "indice_vs_settimana_prima_media7": 0.079
+  },
+  {
+   "giorno": "2026-11-29",
+   "fonte": "stima del giorno prima (meteo previsto)",
+   "mae_fuzzy": 727.958,
+   "mae_settimana_prima": 902.962,
+   "mae_mango": 791.139,
+   "indice_vs_mango": 0.08,
+   "indice_vs_settimana_prima": 0.194,
+   "indice_vs_mango_media7": 0.036,
+   "indice_vs_settimana_prima_media7": 0.073
   }
  ],
  "carichi_ripetitivi": {
   "soglia_w": 2000.0,
   "giorni": 30,
   "quota_giorni_per_ora": {
-   "0": 0.17,
+   "0": 0.2,
    "1": 0.17,
    "2": 0.2,
-   "3": 0.23,
+   "3": 0.2,
    "4": 0.17,
    "5": 0.13,
-   "6": 0.37,
-   "7": 0.5,
-   "8": 0.43,
-   "9": 0.43,
-   "10": 0.3,
-   "11": 0.43,
-   "12": 0.47,
+   "6": 0.4,
+   "7": 0.53,
+   "8": 0.47,
+   "9": 0.47,
+   "10": 0.27,
+   "11": 0.4,
+   "12": 0.43,
    "13": 0.33,
    "14": 0.27,
-   "15": 0.37,
-   "16": 0.33,
-   "17": 0.33,
+   "15": 0.4,
+   "16": 0.37,
+   "17": 0.37,
    "18": 0.37,
    "19": 0.73,
    "20": 0.73,
-   "21": 0.33,
+   "21": 0.37,
    "22": 0.4,
    "23": 0.23
   },
