@@ -1,0 +1,58 @@
+[
+ {
+  "ora": "2026-12-03T05:53+01:00",
+  "dati_fino_a": "2026-12-03T05:30+01:00",
+  "soc_kwh": 3.85,
+  "modo": "terzi",
+  "nome_modo": "Third-party dispatch",
+  "atteso_eur": 22.112,
+  "punteggi_semi": {
+   "lineare - Third-party": 21.991,
+   "lineare - TOU": 21.214,
+   "Fully fed to grid": 16.734,
+   "fuzzy - Third-party": 17.156,
+   "fuzzy - TOU": 17.212,
+   "piano precedente": 18.849
+  },
+  "fine_calcoli": "2026-12-03T05:54:37+01:00",
+  "stabilita": {
+   "guadagno_eur": 0.089,
+   "soglia_eur": 0.1,
+   "ricavo_4h_piano_spedito_eur": 0.011,
+   "cambio": false,
+   "motivo": "guadagno sotto la soglia: per le prossime 4 ore resta il piano spedito"
+  },
+  "generazioni": 934,
+  "valutazioni": 112200,
+  "secondi": 43.8,
+  "pd_atteso_eur": 23.435,
+  "pd_secondi": 0.11,
+  "pd_soc_kwh": 7.23,
+  "pd_ora": "03/12 05:30-11:00 Third-party fermo",
+  "ore_prezzo_previsto": 24,
+  "theta": {
+   "valore_finale": 1.3663,
+   "k_scenari": 1.5776,
+   "peso_lati": 0.1169,
+   "costo_cambio": 0.0,
+   "fz_basso": 0.05,
+   "fz_alto": 0.7868,
+   "fz_scarica": 1.2206
+  },
+  "orizzonte_fino_a": "2026-12-05T00:00+01:00",
+  "previsione_kwh": 52.53,
+  "modelli": [
+   "ecmwf_ifs025",
+   "icon_seamless",
+   "italia_meteo_arpae_icon_2i",
+   "meteofrance_seamless"
+  ],
+  "modelli_errore": {},
+  "modello_per_orizzonte": {
+   "0-2h": "italia_meteo_arpae_icon_2i",
+   "2-12h": "icon_seamless",
+   "oltre 12h": "icon_seamless"
+  },
+  "correzione_ultime_letture": 1.0
+ }
+]
