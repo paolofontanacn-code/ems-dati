@@ -1,15 +1,15 @@
 {
- "aggiornato": "2026-12-03T05:54:38+01:00",
+ "aggiornato": "2026-12-04T06:54:22+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
- "eseguito_fino_a": "2026-12-03T05:30+01:00",
- "soc_kwh": 3.854,
+ "eseguito_fino_a": "2026-12-03T18:15+01:00",
+ "soc_kwh": 14.138,
  "modo_attuale": "terzi",
  "errore_modelli": {
   "italia_meteo_arpae_icon_2i": {
    "2-12h": {
-    "mae": 0.0498435811296216,
-    "n": 3178
+    "mae": 0.05254097091672221,
+    "n": 3214
    },
    "0-2h": {
     "mae": 0.04939159368714086,
@@ -22,8 +22,8 @@
   },
   "meteofrance_seamless": {
    "2-12h": {
-    "mae": 0.05129035439752005,
-    "n": 3257
+    "mae": 0.05309073000953184,
+    "n": 3293
    },
    "0-2h": {
     "mae": 0.07348903714269162,
@@ -36,8 +36,8 @@
   },
   "icon_seamless": {
    "2-12h": {
-    "mae": 0.04662154588570378,
-    "n": 3283
+    "mae": 0.05011444677786202,
+    "n": 3319
    },
    "0-2h": {
     "mae": 0.06502189131792147,
@@ -50,12 +50,12 @@
   },
   "ecmwf_ifs025": {
    "2-12h": {
-    "mae": 0.054438860737434216,
-    "n": 3321
+    "mae": 0.053690020128461406,
+    "n": 3359
    },
    "0-2h": {
-    "mae": 0.05719228865728011,
-    "n": 603
+    "mae": 0.0516864704181953,
+    "n": 605
    },
    "oltre 12h": {
     "mae": 0.054850652704745935,
@@ -70,13 +70,13 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 1.3663,
-  "k_scenari": 1.5776,
-  "peso_lati": 0.1169,
+  "valore_finale": 1.229,
+  "k_scenari": 1.7076,
+  "peso_lati": 0.0165,
   "costo_cambio": 0.0,
-  "fz_basso": 0.05,
-  "fz_alto": 0.7868,
-  "fz_scarica": 1.2206
+  "fz_basso": 0.0675,
+  "fz_alto": 0.8762,
+  "fz_scarica": 0.922
  },
  "parametri": {
   "p_impianto_kw": 20.0,
@@ -96,12 +96,12 @@
   ],
   "inverter_fonte": "misurato dal Mango (ultimo valore)",
   "eta_carica": [
-   0.9706,
+   0.97,
    null,
    null
   ],
   "eta_scarica": [
-   0.8896,
+   0.8895,
    null,
    null
   ],
