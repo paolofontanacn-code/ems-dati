@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T06:54:22+01:00",
+ "aggiornato": "2026-12-04T15:43:23+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
  "eseguito_fino_a": "2026-12-03T18:15+01:00",
@@ -71,12 +71,12 @@
  ],
  "theta": {
   "valore_finale": 1.229,
-  "k_scenari": 1.7076,
-  "peso_lati": 0.0165,
-  "costo_cambio": 0.0,
-  "fz_basso": 0.0675,
-  "fz_alto": 0.8762,
-  "fz_scarica": 0.922
+  "k_scenari": 1.015,
+  "peso_lati": 0.0,
+  "costo_cambio": 0.1989,
+  "fz_basso": 0.0992,
+  "fz_alto": 0.7881,
+  "fz_scarica": 0.9863
  },
  "parametri": {
   "p_impianto_kw": 20.0,
@@ -96,12 +96,12 @@
   ],
   "inverter_fonte": "misurato dal Mango (ultimo valore)",
   "eta_carica": [
-   0.97,
+   0.9699,
    null,
    null
   ],
   "eta_scarica": [
-   0.8895,
+   0.8902,
    null,
    null
   ],
