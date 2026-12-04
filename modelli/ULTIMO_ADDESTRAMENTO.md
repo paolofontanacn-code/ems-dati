@@ -1,4 +1,4 @@
-# Ultimo addestramento - 04/12/2026 15:42
+# Ultimo addestramento - 04/12/2026 23:28
 
 Dati: 7525 quarti d'ora su 82 giorni (2026-09-12 - 2026-12-03).
 
@@ -13,4 +13,3 @@ Verifica con il meteo PREVISTO la sera prima (richieste del Mango) in 649 quarti
 
 Consumi per le decisioni: logica fuzzy.
 Pompa di calore (W per grado sotto 18 C, quadrato/10, x vento/10, x sole/1000, sopra 24 C): 21.3, 17.1, 6.1, -0.0, 156.6
-Previsioni per 20261205: accettate (consumi: logica fuzzy (migliore delle previsioni del Mango)).
