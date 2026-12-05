@@ -1,6 +1,6 @@
 {
  "revisione": "R07",
- "aggiornato": "2026-12-05T04:48+01:00",
+ "aggiornato": "2026-12-05T14:14+01:00",
  "verifica": {
   "giorni": 7,
   "mae_fuzzy": 676.0,
@@ -138,19 +138,6 @@
   }
  ],
  "storico": [
-  {
-   "quando": "2026-11-15T06:09+01:00",
-   "giorni": 7,
-   "mae_fuzzy": 600.9,
-   "mae_mango": 636.3,
-   "mae_ml": 680.5,
-   "scelta": "logica fuzzy",
-   "accettata": true,
-   "motivo": "migliore delle previsioni del Mango",
-   "inerzia_ore": 3,
-   "oblio": 0.995,
-   "ritardi": false
-  },
   {
    "quando": "2026-11-15T06:33+01:00",
    "giorni": 7,
@@ -4050,6 +4037,19 @@
    "inerzia_ore": 48,
    "oblio": 0.98,
    "ritardi": true
+  },
+  {
+   "quando": "2026-12-05T14:14+01:00",
+   "giorni": 7,
+   "mae_fuzzy": 676.0,
+   "mae_mango": 708.0,
+   "mae_ml": 743.2,
+   "scelta": "logica fuzzy",
+   "accettata": true,
+   "motivo": "migliore delle previsioni del Mango",
+   "inerzia_ore": 48,
+   "oblio": 0.98,
+   "ritardi": true
   }
  ],
  "incidenze": {
@@ -4094,17 +4094,6 @@
  },
  "bravura": [
   {
-   "giorno": "2026-10-05",
-   "fonte": "ricalcolata dopo, sui soli giorni prima e con il meteo misurato",
-   "mae_fuzzy": 214.735,
-   "mae_settimana_prima": 276.444,
-   "mae_mango": null,
-   "indice_vs_mango": null,
-   "indice_vs_settimana_prima": 0.223,
-   "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.223
-  },
-  {
    "giorno": "2026-10-06",
    "fonte": "ricalcolata dopo, sui soli giorni prima e con il meteo misurato",
    "mae_fuzzy": 399.95,
@@ -4113,7 +4102,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": 0.186,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.205
+   "indice_vs_settimana_prima_media7": 0.186
   },
   {
    "giorno": "2026-10-07",
@@ -4124,7 +4113,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": -0.083,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.109
+   "indice_vs_settimana_prima_media7": 0.052
   },
   {
    "giorno": "2026-10-08",
@@ -4135,7 +4124,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": 0.158,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.121
+   "indice_vs_settimana_prima_media7": 0.087
   },
   {
    "giorno": "2026-10-09",
@@ -4146,7 +4135,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": 0.25,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.147
+   "indice_vs_settimana_prima_media7": 0.128
   },
   {
    "giorno": "2026-10-10",
@@ -4157,7 +4146,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": 0.328,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.177
+   "indice_vs_settimana_prima_media7": 0.168
   },
   {
    "giorno": "2026-10-11",
@@ -4168,7 +4157,7 @@
    "indice_vs_mango": null,
    "indice_vs_settimana_prima": 0.312,
    "indice_vs_mango_media7": null,
-   "indice_vs_settimana_prima_media7": 0.196
+   "indice_vs_settimana_prima_media7": 0.192
   },
   {
    "giorno": "2026-10-12",
