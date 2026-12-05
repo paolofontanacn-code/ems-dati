@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T23:28:49+01:00",
+ "aggiornato": "2026-12-05T04:49:10+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
  "eseguito_fino_a": "2026-12-03T18:15+01:00",
@@ -70,13 +70,13 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 1.2564,
-  "k_scenari": 1.1711,
-  "peso_lati": 0.0025,
-  "costo_cambio": 0.2063,
-  "fz_basso": 0.0813,
-  "fz_alto": 0.7801,
-  "fz_scarica": 0.7482
+  "valore_finale": 1.392,
+  "k_scenari": 0.2727,
+  "peso_lati": 0.1455,
+  "costo_cambio": 0.0,
+  "fz_basso": 0.05,
+  "fz_alto": 0.7999,
+  "fz_scarica": 0.6963
  },
  "parametri": {
   "p_impianto_kw": 20.0,
