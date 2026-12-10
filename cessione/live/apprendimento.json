@@ -1,14 +1,14 @@
 {
  "revisione": "R11",
- "aggiornato": "2026-12-09T14:38:52+01:00",
+ "aggiornato": "2026-12-10T06:01:35+01:00",
  "theta": {
   "valore_finale": 1.3654,
   "k_scenari": 0.0,
-  "peso_lati": 0.0416,
-  "costo_cambio": 0.0013,
-  "fz_basso": 0.19,
-  "fz_alto": 0.7418,
-  "fz_scarica": 0.376
+  "peso_lati": 0.0,
+  "costo_cambio": 0.0,
+  "fz_basso": 0.2063,
+  "fz_alto": 0.7618,
+  "fz_scarica": 0.6241
  },
  "storico": [
   {
@@ -793,6 +793,15 @@
    "adottato": true,
    "parametri_provati": 136,
    "secondi": 2679
+  },
+  {
+   "quando": "2026-12-10T06:01+01:00",
+   "decisioni": 17,
+   "eur_parametri_in_uso": 57.405,
+   "eur_migliore_trovato": 58.668,
+   "adottato": true,
+   "parametri_provati": 93,
+   "secondi": 2673
   }
  ],
  "ultimi_provati": [
@@ -800,145 +809,169 @@
    "theta": {
     "valore_finale": 1.3654,
     "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.19,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.836
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.19,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.836
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0421,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.19,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.836
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3638,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.174,
-    "fz_alto": 0.7294,
-    "fz_scarica": 0.3466
-   },
-   "eur": 58.755
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3155,
-    "k_scenari": 0.6115,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.2519,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.4496
-   },
-   "eur": 58.724
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3395,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
+    "peso_lati": 0.0,
     "costo_cambio": 0.0,
-    "fz_basso": 0.19,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.4639
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.702
+   "eur": 58.668
   },
   {
    "theta": {
-    "valore_finale": 1.3258,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0425,
-    "costo_cambio": 0.0172,
-    "fz_basso": 0.2032,
-    "fz_alto": 0.7361,
-    "fz_scarica": 0.376
+    "valore_finale": 1.3654,
+    "k_scenari": 0.0285,
+    "peso_lati": 0.0214,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2015,
+    "fz_alto": 0.7669,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.677
+   "eur": 58.506
+  },
+  {
+   "theta": {
+    "valore_finale": 1.4242,
+    "k_scenari": 0.1938,
+    "peso_lati": 0.003,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
+   },
+   "eur": 58.505
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3249,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2256,
+    "fz_alto": 0.7292,
+    "fz_scarica": 0.7078
+   },
+   "eur": 58.469
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3813,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.187,
+    "fz_alto": 0.7588,
+    "fz_scarica": 0.6241
+   },
+   "eur": 58.459
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3776,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0166,
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.603
+   },
+   "eur": 58.449
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3927,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0078,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7543,
+    "fz_scarica": 0.5726
+   },
+   "eur": 58.439
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3443,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0071,
+    "fz_basso": 0.1989,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
+   },
+   "eur": 58.428
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3168,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0474,
+    "fz_basso": 0.1727,
+    "fz_alto": 0.8043,
+    "fz_scarica": 0.6241
+   },
+   "eur": 58.378
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3283,
+    "k_scenari": 0.021,
+    "peso_lati": 0.0158,
+    "costo_cambio": 0.0112,
+    "fz_basso": 0.2401,
+    "fz_alto": 0.7649,
+    "fz_scarica": 0.6042
+   },
+   "eur": 58.346
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3613,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2131,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6539
+   },
+   "eur": 58.334
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3715,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0057,
+    "fz_basso": 0.2146,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.63
+   },
+   "eur": 58.287
   },
   {
    "theta": {
     "valore_finale": 1.3654,
     "k_scenari": 0.0,
     "peso_lati": 0.0,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.2038,
-    "fz_alto": 0.7582,
-    "fz_scarica": 0.4893
+    "costo_cambio": 0.0286,
+    "fz_basso": 0.2468,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.637
+   "eur": 58.27
   },
   {
    "theta": {
-    "valore_finale": 1.362,
-    "k_scenari": 0.0916,
-    "peso_lati": 0.071,
-    "costo_cambio": 0.0,
-    "fz_basso": 0.1965,
-    "fz_alto": 0.7378,
-    "fz_scarica": 0.3276
-   },
-   "eur": 58.592
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
+    "valore_finale": 1.3402,
     "k_scenari": 0.0,
-    "peso_lati": 0.0369,
+    "peso_lati": 0.1014,
     "costo_cambio": 0.0,
-    "fz_basso": 0.19,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
+    "fz_basso": 0.2471,
+    "fz_alto": 0.7099,
+    "fz_scarica": 0.5017
    },
-   "eur": 58.589
-  },
-  {
-   "theta": {
-    "valore_finale": 1.376,
-    "k_scenari": 0.0449,
-    "peso_lati": 0.0269,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.1888,
-    "fz_alto": 0.7337,
-    "fz_scarica": 0.4166
-   },
-   "eur": 58.567
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3399,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0,
-    "fz_basso": 0.1706,
-    "fz_alto": 0.7479,
-    "fz_scarica": 0.3068
-   },
-   "eur": 58.547
+   "eur": 58.259
   },
   {
    "theta": {
@@ -946,95 +979,71 @@
     "k_scenari": 0.0,
     "peso_lati": 0.0,
     "costo_cambio": 0.0,
-    "fz_basso": 0.2038,
-    "fz_alto": 0.7582,
-    "fz_scarica": 0.4893
+    "fz_basso": 0.2747,
+    "fz_alto": 0.8048,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.486
+   "eur": 58.238
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3066,
+    "k_scenari": 0.1466,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.01,
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6083
+   },
+   "eur": 58.238
   },
   {
    "theta": {
     "valore_finale": 1.3654,
     "k_scenari": 0.0,
-    "peso_lati": 0.0098,
-    "costo_cambio": 0.0311,
-    "fz_basso": 0.2083,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.455
-  },
-  {
-   "theta": {
-    "valore_finale": 1.4019,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.2096,
-    "fz_alto": 0.7544,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.446
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0337,
-    "costo_cambio": 0.0229,
-    "fz_basso": 0.1616,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.3241
-   },
-   "eur": 58.44
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0633,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0389,
-    "fz_basso": 0.2196,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.376
-   },
-   "eur": 58.419
-  },
-  {
-   "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0501,
-    "peso_lati": 0.0661,
+    "peso_lati": 0.0,
     "costo_cambio": 0.0,
-    "fz_basso": 0.1814,
-    "fz_alto": 0.7475,
-    "fz_scarica": 0.376
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.5721
    },
-   "eur": 58.416
+   "eur": 58.212
+  },
+  {
+   "theta": {
+    "valore_finale": 1.3084,
+    "k_scenari": 0.0,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.22,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
+   },
+   "eur": 58.187
   },
   {
    "theta": {
     "valore_finale": 1.3654,
     "k_scenari": 0.0,
-    "peso_lati": 0.0617,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.19,
-    "fz_alto": 0.698,
-    "fz_scarica": 0.4821
+    "peso_lati": 0.0057,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2089,
+    "fz_alto": 0.7699,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.411
+   "eur": 58.168
   },
   {
    "theta": {
-    "valore_finale": 1.3654,
-    "k_scenari": 0.0,
-    "peso_lati": 0.0416,
-    "costo_cambio": 0.0013,
-    "fz_basso": 0.1917,
-    "fz_alto": 0.7418,
-    "fz_scarica": 0.425
+    "valore_finale": 1.3557,
+    "k_scenari": 0.0907,
+    "peso_lati": 0.0,
+    "costo_cambio": 0.0,
+    "fz_basso": 0.2063,
+    "fz_alto": 0.7618,
+    "fz_scarica": 0.6241
    },
-   "eur": 58.402
+   "eur": 58.162
   }
  ]
 }
