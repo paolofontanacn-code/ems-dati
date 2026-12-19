@@ -1,4 +1,4 @@
-# Report EMS Cismondi - 17/12/2026 (feriale)
+# Report EMS Cismondi - 18/12/2026 (feriale)
 
 **SOLO SIMULAZIONE**: nessun comando inviato all'inverter.
 
@@ -23,8 +23,8 @@ Condizione 1 (reale): acquisti 0.00 EUR, cessioni 0.00 EUR, usura batteria (0.00
 
 | Profilo | Prelievo kWh | Immissione kWh | Costo EUR | Ricavo EUR | Usura EUR | Cambiamenti (EUR) | Maggiore acquisto kWh (EUR) | Maggiore cessione kWh (EUR) | Beneficio sulla condizione 1 EUR | Beneficio su automatico simulato EUR | Beneficio con SOC EUR | Beneficio su condizione 0 EUR | Rimpianto EUR | Finestre |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C2 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 6 (0.01) | 0.00 (0.00) | 0.00 (0.00) | -0.01 | -0.01 | -0.48 | -0.01 | - | 6 |
-| C3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0 (0.00) | 0.00 (0.00) | 0.00 (0.00) | 0.00 | 0.00 | -0.90 | 0.00 | - | 1 |
+| C2 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0 (0.00) | 0.00 (0.00) | 0.00 (0.00) | 0.00 | 0.00 | -0.47 | 0.00 | - | 0 |
+| C3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1 (0.00) | 0.00 (0.00) | 0.00 (0.00) | -0.00 | -0.00 | -0.90 | -0.00 | - | 1 |
 
 Costo netto = acquisto (prezzo fisso F0) - vendita (prezzo NORD al quarto d'ora) + usura batteria (0,02 EUR/kWh scaricato). Beneficio sulla condizione 1 = costo netto della condizione 1 (dati reali) - costo netto della condizione. Beneficio su automatico simulato = stesso confronto con l'automatico rifatto dal simulatore (controllo del simulatore). Beneficio su condizione 0 = confronto con l'impianto senza batteria. Con SOC: tiene conto del valore dell'energia rimasta in batteria a fine giornata. Rimpianto = distanza dall'ottimo calcolato a posteriori con i dati veri del giorno.
 
@@ -33,21 +33,15 @@ Errore medio consumi: sera prima - W, modello - W.  FV: sera prima - W, modello 
 Rendimenti usati: carica 0.979, scarica 0.888. Ore con SOC reale >= 90 %: -.
 
 ## Carico di lavoro del Mango
-Cicli: 288. CPU per ciclo: media 0.197 s, massimo 0.895 s (qui). Calcolo del piano: massimo 0.878 s (qui).
+Cicli: 288. CPU per ciclo: media 0.196 s, massimo 1.095 s (qui). Calcolo del piano: massimo 0.990 s (qui).
 Stima sul Mango: media da tarare, massimo da tarare, piano da tarare (lanciare benchmark_mango.lua sul Mango e scrivere FATTORE_MANGO in config.lua).
-Memoria Lua massima 20866.55 kB. Scritture nella memoria interna 1398.83 kB al giorno.
-Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 27, GitHub 26; dati ricevuti circa 1265.83 kB.
+Memoria Lua massima 22394.86 kB. Scritture nella memoria interna 1364.76 kB al giorno.
+Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1276.27 kB.
 
 ## Periodi di carica e scarica forzata (profili)
 | Profilo | Inizio | Fine | Azione | SOC | Energia kWh | Motivo |
 |---|---|---|---|---|---|---|
-| C2 | 00:00 | 09:00 | CARICA_FV_1000 | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -10.31 EUR fino a fine prezzi; vantaggio su AUTO 0.007 EUR |
-| C2 | 09:00 | 09:45 | SCARICA_4000 | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -4.72 EUR fino a fine prezzi; vantaggio su AUTO 0.011 EUR |
-| C2 | 09:45 | 10:00 | CARICA_FV_1000 | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -4.44 EUR fino a fine prezzi; vantaggio su AUTO 0.004 EUR |
-| C2 | 10:00 | 10:15 | SCARICA_4000 | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -4.36 EUR fino a fine prezzi; vantaggio su AUTO 0.008 EUR |
-| C2 | 10:15 | 17:15 | BATTERIA_FERMA | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -4.34 EUR fino a fine prezzi; vantaggio su AUTO 0.002 EUR |
-| C2 | 17:15 | 18:00 | SCARICA_4000 | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -14.09 EUR fino a fine prezzi; vantaggio su AUTO 0.009 EUR |
-| C3 | 00:00 | 00:00 | BATTERIA_FERMA | 5.91 -> 5.91 | carica 0.00, scarica 0.00 | piano -3.59 EUR fino a fine prezzi; vantaggio su AUTO 0.007 EUR |
+| C3 | 00:00 | 19:00 | BATTERIA_FERMA | 5.91 -> 5.91 | carica 0.00, scarica 0.00 | piano -3.59 EUR fino a fine prezzi; vantaggio su AUTO 0.007 EUR |
 
 ## Segnalazioni
 - Ottimo a posteriori non calcolato: dati del giorno incompleti (letture mancanti in qualche quarto d'ora).
