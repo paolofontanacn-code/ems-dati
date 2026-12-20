@@ -1,4 +1,4 @@
-# Report EMS Cismondi - 18/12/2026 (feriale)
+# Report EMS Cismondi - 19/12/2026 (sabato)
 
 **SOLO SIMULAZIONE**: nessun comando inviato all'inverter.
 
@@ -24,7 +24,7 @@ Condizione 1 (reale): acquisti 0.00 EUR, cessioni 0.00 EUR, usura batteria (0.00
 | Profilo | Prelievo kWh | Immissione kWh | Costo EUR | Ricavo EUR | Usura EUR | Cambiamenti (EUR) | Maggiore acquisto kWh (EUR) | Maggiore cessione kWh (EUR) | Beneficio sulla condizione 1 EUR | Beneficio su automatico simulato EUR | Beneficio con SOC EUR | Beneficio su condizione 0 EUR | Rimpianto EUR | Finestre |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | C2 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0 (0.00) | 0.00 (0.00) | 0.00 (0.00) | 0.00 | 0.00 | -0.47 | 0.00 | - | 0 |
-| C3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1 (0.00) | 0.00 (0.00) | 0.00 (0.00) | -0.00 | -0.00 | -0.90 | -0.00 | - | 1 |
+| C3 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0 (0.00) | 0.00 (0.00) | 0.00 (0.00) | 0.00 | 0.00 | -0.90 | 0.00 | - | 0 |
 
 Costo netto = acquisto (prezzo fisso F0) - vendita (prezzo NORD al quarto d'ora) + usura batteria (0,02 EUR/kWh scaricato). Beneficio sulla condizione 1 = costo netto della condizione 1 (dati reali) - costo netto della condizione. Beneficio su automatico simulato = stesso confronto con l'automatico rifatto dal simulatore (controllo del simulatore). Beneficio su condizione 0 = confronto con l'impianto senza batteria. Con SOC: tiene conto del valore dell'energia rimasta in batteria a fine giornata. Rimpianto = distanza dall'ottimo calcolato a posteriori con i dati veri del giorno.
 
@@ -33,15 +33,13 @@ Errore medio consumi: sera prima - W, modello - W.  FV: sera prima - W, modello 
 Rendimenti usati: carica 0.979, scarica 0.888. Ore con SOC reale >= 90 %: -.
 
 ## Carico di lavoro del Mango
-Cicli: 288. CPU per ciclo: media 0.196 s, massimo 1.095 s (qui). Calcolo del piano: massimo 0.990 s (qui).
+Cicli: 288. CPU per ciclo: media 0.190 s, massimo 0.909 s (qui). Calcolo del piano: massimo 0.890 s (qui).
 Stima sul Mango: media da tarare, massimo da tarare, piano da tarare (lanciare benchmark_mango.lua sul Mango e scrivere FATTORE_MANGO in config.lua).
-Memoria Lua massima 22394.86 kB. Scritture nella memoria interna 1364.76 kB al giorno.
-Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1276.27 kB.
+Memoria Lua massima 22335.74 kB. Scritture nella memoria interna 1357.94 kB al giorno.
+Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 29, GitHub 22; dati ricevuti circa 1283.92 kB.
 
 ## Periodi di carica e scarica forzata (profili)
-| Profilo | Inizio | Fine | Azione | SOC | Energia kWh | Motivo |
-|---|---|---|---|---|---|---|
-| C3 | 00:00 | 19:00 | BATTERIA_FERMA | 5.91 -> 5.91 | carica 0.00, scarica 0.00 | piano -3.59 EUR fino a fine prezzi; vantaggio su AUTO 0.007 EUR |
+Nessun periodo forzato: tutti i profili sono rimasti in autoconsumo.
 
 ## Segnalazioni
 - Ottimo a posteriori non calcolato: dati del giorno incompleti (letture mancanti in qualche quarto d'ora).
