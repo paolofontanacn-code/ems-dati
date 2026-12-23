@@ -1,4 +1,4 @@
-# Report EMS Cismondi - 21/12/2026 (feriale)
+# Report EMS Cismondi - 22/12/2026 (feriale)
 
 **SOLO SIMULAZIONE**: nessun comando inviato all'inverter.
 
@@ -33,16 +33,16 @@ Errore medio consumi: sera prima - W, modello - W.  FV: sera prima - W, modello 
 Rendimenti usati: carica 0.979, scarica 0.888. Ore con SOC reale >= 90 %: -.
 
 ## Carico di lavoro del Mango
-Cicli: 288. CPU per ciclo: media 0.101 s, massimo 0.911 s (qui). Calcolo del piano: massimo 0.791 s (qui).
+Cicli: 288. CPU per ciclo: media 0.201 s, massimo 0.850 s (qui). Calcolo del piano: massimo 0.784 s (qui).
 Stima sul Mango: media da tarare, massimo da tarare, piano da tarare (lanciare benchmark_mango.lua sul Mango e scrivere FATTORE_MANGO in config.lua).
-Memoria Lua massima 17358.07 kB. Scritture nella memoria interna 1379.69 kB al giorno.
-Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1272.41 kB.
+Memoria Lua massima 21246.64 kB. Scritture nella memoria interna 1389.60 kB al giorno.
+Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1272.72 kB.
 
 ## Periodi di carica e scarica forzata (profili)
 | Profilo | Inizio | Fine | Azione | SOC | Energia kWh | Motivo |
 |---|---|---|---|---|---|---|
+| C3 | 00:00 | 13:30 | BATTERIA_FERMA | 5.91 -> 5.91 | carica 0.00, scarica 0.00 | piano -3.83 EUR fino a fine prezzi; vantaggio su AUTO 0.004 EUR |
 | C2 | 00:00 | 00:00 | BATTERIA_FERMA | 20.34 -> 20.34 | carica 0.00, scarica 0.00 | piano -14.25 EUR fino a fine prezzi; vantaggio su AUTO 0.000 EUR |
-| C3 | 10:00 | 00:00 | BATTERIA_FERMA | 5.91 -> 5.91 | carica 0.00, scarica 0.00 | piano -3.83 EUR fino a fine prezzi; vantaggio su AUTO 0.004 EUR |
 
 ## Segnalazioni
 - Ottimo a posteriori non calcolato: dati del giorno incompleti (letture mancanti in qualche quarto d'ora).
