@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T16:16:29+01:00",
+ "aggiornato": "2026-12-26T20:41:40+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -415,9 +415,9 @@
   }
  ],
  "oggi": "2026-12-26",
- "piano": "2026-12-26",
+ "piano": "2026-12-27",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 26/12/2026 15:15:48 UTC",
+  "Controllo di rete del giro su GitHub - 26/12/2026 19:40:49 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -503,6 +503,11 @@
   "2026-12-26 15:40:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:40:00",
   "2026-12-26 15:45:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:45:00",
   "2026-12-26 15:50:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:50:00",
-  "2026-12-26 15:55:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:55:00"
+  "2026-12-26 15:55:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:55:00",
+  "2026-12-26 20:40:56  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-26 20:40:56  Token Huawei rinnovato.",
+  "2026-12-26 20:41:03  GitHub: rigioco 2026-12-26 15:55:00 -> 2026-12-26 20:20:00 (53 letture dallo storico)",
+  "2026-12-26 16:00:00  Previsioni di GitHub per 20261227 ricevute e accettate",
+  "2026-12-26 16:15:00  Piano della sera per 20261227 salvato"
  ]
 }
