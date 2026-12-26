@@ -1,4 +1,4 @@
-# Report EMS Cismondi - 24/12/2026 (feriale)
+# Report EMS Cismondi - 25/12/2026 (festivo)
 
 **SOLO SIMULAZIONE**: nessun comando inviato all'inverter.
 
@@ -33,10 +33,10 @@ Errore medio consumi: sera prima - W, modello - W.  FV: sera prima - W, modello 
 Rendimenti usati: carica 0.979, scarica 0.888. Ore con SOC reale >= 90 %: -.
 
 ## Carico di lavoro del Mango
-Cicli: 288. CPU per ciclo: media 0.177 s, massimo 0.854 s (qui). Calcolo del piano: massimo 0.779 s (qui).
+Cicli: 288. CPU per ciclo: media 0.179 s, massimo 0.857 s (qui). Calcolo del piano: massimo 0.780 s (qui).
 Stima sul Mango: media da tarare, massimo da tarare, piano da tarare (lanciare benchmark_mango.lua sul Mango e scrivere FATTORE_MANGO in config.lua).
-Memoria Lua massima 19773.65 kB. Scritture nella memoria interna 1375.50 kB al giorno.
-Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1272.15 kB.
+Memoria Lua massima 22465.20 kB. Scritture nella memoria interna 1369.95 kB al giorno.
+Chiamate che il Mango farebbe in un giorno: Huawei 864 (limite 950), GME 3, meteo 28, GitHub 26; dati ricevuti circa 1273.36 kB.
 
 ## Periodi di carica e scarica forzata (profili)
 Nessun periodo forzato: tutti i profili sono rimasti in autoconsumo.
