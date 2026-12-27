@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T00:38:41+01:00",
+ "aggiornato": "2026-12-27T03:53:00+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -421,7 +421,7 @@
  "oggi": "2026-12-27",
  "piano": "2026-12-27",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 26/12/2026 23:37:18 UTC",
+  "Controllo di rete del giro su GitHub - 27/12/2026 02:52:20 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -517,6 +517,9 @@
   "2026-12-27 00:37:26  Token Huawei rinnovato.",
   "2026-12-27 00:37:34  GitHub: rigioco 2026-12-26 20:20:00 -> 2026-12-27 00:15:00 (47 letture dallo storico)",
   "2026-12-27 00:00:00  Giorno 20261226 chiuso: costo netto condizione 0 3.10 EUR, condizione 1 (reale) 2.02 EUR; beneficio sulla 1: C2 -0.63, C3 -1.05 EUR",
-  "2026-12-27 00:00:00  GitHub: inviati 11 file"
+  "2026-12-27 00:00:00  GitHub: inviati 11 file",
+  "2026-12-27 03:52:26  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-27 03:52:27  Token Huawei rinnovato.",
+  "2026-12-27 03:52:29  GitHub: rigioco 2026-12-27 00:15:00 -> 2026-12-27 03:30:00 (39 letture dallo storico)"
  ]
 }
