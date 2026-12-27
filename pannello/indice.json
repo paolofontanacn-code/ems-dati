@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T11:07:14+01:00",
+ "aggiornato": "2026-12-27T17:58:34+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -421,7 +421,7 @@
  "oggi": "2026-12-27",
  "piano": "2026-12-27",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 27/12/2026 10:06:25 UTC",
+  "Controllo di rete del giro su GitHub - 27/12/2026 16:57:38 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -524,6 +524,12 @@
   "2026-12-27 11:06:37  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-27 11:06:37  Token Huawei rinnovato.",
   "2026-12-27 11:06:43  GitHub: rigioco 2026-12-27 03:30:00 -> 2026-12-27 10:45:00 (87 letture dallo storico)",
-  "2026-12-27 04:00:00  Coefficienti da GitHub: non applicati: non accettato"
+  "2026-12-27 04:00:00  Coefficienti da GitHub: non applicati: non accettato",
+  "2026-12-27 17:57:48  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-27 17:57:49  Token Huawei rinnovato.",
+  "2026-12-27 17:57:54  GitHub: rigioco 2026-12-27 10:45:00 -> 2026-12-27 17:35:00 (82 letture dallo storico)",
+  "2026-12-27 13:30:00  Prezzi GME del 20261228 salvati: 24 ore, NORD da 0.1407 a 0.2150 EUR/kWh, con quarti d'ora",
+  "2026-12-27 13:30:00  Richiesta delle previsioni di 20261228 inviata a GitHub",
+  "2026-12-27 14:00:00  GitHub: inviati 2 file"
  ]
 }
