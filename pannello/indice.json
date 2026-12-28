@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:25:42+01:00",
+ "aggiornato": "2026-12-28T02:40:48+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -415,13 +415,17 @@
   },
   {
    "g": "2026-12-27",
+   "tipo": "simulato"
+  },
+  {
+   "g": "2026-12-28",
    "tipo": "oggi"
   }
  ],
- "oggi": "2026-12-27",
+ "oggi": "2026-12-28",
  "piano": "2026-12-28",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 27/12/2026 21:25:00 UTC",
+  "Controllo di rete del giro su GitHub - 28/12/2026 01:39:58 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -458,9 +462,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-26 12:05:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:05:00",
-  "2026-12-26 12:10:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:10:00",
-  "2026-12-26 12:15:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:15:00",
   "2026-12-26 12:20:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:20:00",
   "2026-12-26 12:25:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:25:00",
   "2026-12-26 12:30:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 12:30:00",
@@ -535,6 +536,11 @@
   "2026-12-27 22:25:10  Token Huawei rinnovato.",
   "2026-12-27 22:25:17  GitHub: rigioco 2026-12-27 17:35:00 -> 2026-12-27 22:05:00 (54 letture dallo storico)",
   "2026-12-27 17:45:00  Previsioni di GitHub per 20261228 ricevute e accettate",
-  "2026-12-27 18:00:00  Piano della sera per 20261228 salvato"
+  "2026-12-27 18:00:00  Piano della sera per 20261228 salvato",
+  "2026-12-28 02:40:05  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-28 02:40:05  Token Huawei rinnovato.",
+  "2026-12-28 02:40:14  GitHub: rigioco 2026-12-27 22:05:00 -> 2026-12-28 02:20:00 (51 letture dallo storico)",
+  "2026-12-28 00:00:00  Giorno 20261227 chiuso: costo netto condizione 0 6.26 EUR, condizione 1 (reale) 6.07 EUR; beneficio sulla 1: C2 -0.42, C3 0.03 EUR",
+  "2026-12-28 00:00:00  GitHub: inviati 11 file"
  ]
 }
