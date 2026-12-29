@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T13:24:02+01:00",
+ "aggiornato": "2026-12-29T21:27:36+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -427,9 +427,9 @@
   }
  ],
  "oggi": "2026-12-29",
- "piano": "2026-12-29",
+ "piano": "2026-12-30",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 29/12/2026 12:22:37 UTC",
+  "Controllo di rete del giro su GitHub - 29/12/2026 20:26:30 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -466,13 +466,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-26 13:55:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 13:55:00",
-  "2026-12-26 14:00:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:00:00",
-  "2026-12-26 14:00:00  GitHub: inviati 2 file",
-  "2026-12-26 14:05:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:05:00",
-  "2026-12-26 14:10:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:10:00",
-  "2026-12-26 14:15:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:15:00",
-  "2026-12-26 14:20:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:20:00",
   "2026-12-26 14:25:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:25:00",
   "2026-12-26 14:30:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:30:00",
   "2026-12-26 14:35:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:35:00",
@@ -545,6 +538,13 @@
   "2026-12-29 04:00:00  Coefficienti da GitHub: non applicati: non accettato",
   "2026-12-29 13:22:43  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-29 13:22:44  Token Huawei rinnovato.",
-  "2026-12-29 13:22:48  GitHub: rigioco 2026-12-29 04:15:00 -> 2026-12-29 13:00:00 (105 letture dallo storico)"
+  "2026-12-29 13:22:48  GitHub: rigioco 2026-12-29 04:15:00 -> 2026-12-29 13:00:00 (105 letture dallo storico)",
+  "2026-12-29 21:26:37  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-29 21:26:37  Token Huawei rinnovato.",
+  "2026-12-29 21:26:43  GitHub: rigioco 2026-12-29 13:00:00 -> 2026-12-29 21:05:00 (97 letture dallo storico)",
+  "2026-12-29 13:30:00  Prezzi GME del 20261230 salvati: 24 ore, NORD da 0.1706 a 0.2199 EUR/kWh, con quarti d'ora",
+  "2026-12-29 13:30:00  Richiesta delle previsioni di 20261230 inviata a GitHub",
+  "2026-12-29 14:00:00  GitHub: inviati 2 file",
+  "2026-12-29 21:00:00  Piano della sera per 20261230 salvato"
  ]
 }
