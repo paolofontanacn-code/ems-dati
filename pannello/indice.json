@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T02:34:54+01:00",
+ "aggiornato": "2026-12-30T09:38:20+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -433,7 +433,7 @@
  "oggi": "2026-12-30",
  "piano": "2026-12-30",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 30/12/2026 01:34:13 UTC",
+  "Controllo di rete del giro su GitHub - 30/12/2026 08:37:47 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -470,10 +470,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-26 14:55:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 14:55:00",
-  "2026-12-26 15:00:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:00:00",
-  "2026-12-26 15:05:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:05:00",
-  "2026-12-26 15:10:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:10:00",
   "2026-12-26 15:15:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:15:00",
   "2026-12-26 15:20:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:20:00",
   "2026-12-26 15:25:00  Lettura Huawei non riuscita: dato dello storico Huawei mancante per 2026-12-26 15:25:00",
@@ -549,6 +545,10 @@
   "2026-12-30 02:34:30  GitHub: rigioco 2026-12-29 21:05:00 -> 2026-12-30 02:10:00 (61 letture dallo storico)",
   "2026-12-29 21:15:00  Previsioni di GitHub per 20261230 ricevute e accettate",
   "2026-12-30 00:00:00  Giorno 20261229 chiuso: costo netto condizione 0 5.91 EUR, condizione 1 (reale) 5.78 EUR; beneficio sulla 1: C2 0.84, C3 0.05 EUR",
-  "2026-12-30 00:00:00  GitHub: inviati 11 file"
+  "2026-12-30 00:00:00  GitHub: inviati 11 file",
+  "2026-12-30 09:37:53  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-30 09:37:53  Token Huawei rinnovato.",
+  "2026-12-30 09:37:57  GitHub: rigioco 2026-12-30 02:10:00 -> 2026-12-30 09:15:00 (85 letture dallo storico)",
+  "2026-12-30 04:00:00  Coefficienti da GitHub: non applicati: non accettato"
  ]
 }
