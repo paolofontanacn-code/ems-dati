@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-30T23:46:08+01:00",
+ "aggiornato": "2026-12-31T04:40:51+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
- "eseguito_fino_a": "2026-12-30T23:15+01:00",
+ "eseguito_fino_a": "2026-12-31T04:15+01:00",
  "soc_kwh": 0.169,
  "modo_attuale": "terzi",
  "errore_modelli": {
@@ -70,10 +70,10 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 0.6793,
-  "k_scenari": 0.2191,
-  "peso_lati": 0.1463,
-  "costo_cambio": 0.1505,
+  "valore_finale": 1.0407,
+  "k_scenari": 0.5446,
+  "peso_lati": 0.2188,
+  "costo_cambio": 0.1344,
   "fz_basso": 0.13,
   "fz_alto": 0.4875,
   "fz_scarica": 0.9869
