@@ -1,6 +1,6 @@
 {
  "revisione": "R07",
- "aggiornato": "2026-12-31T13:11+01:00",
+ "aggiornato": "2026-12-31T21:11+01:00",
  "verifica": {
   "giorni": 7,
   "mae_fuzzy": 650.4,
@@ -138,19 +138,6 @@
   }
  ],
  "storico": [
-  {
-   "quando": "2026-11-16T21:02+01:00",
-   "giorni": 7,
-   "mae_fuzzy": 616.1,
-   "mae_mango": 647.7,
-   "mae_ml": 676.2,
-   "scelta": "logica fuzzy",
-   "accettata": true,
-   "motivo": "migliore delle previsioni del Mango",
-   "inerzia_ore": 3,
-   "oblio": 0.995,
-   "ritardi": false
-  },
   {
    "quando": "2026-11-16T21:33+01:00",
    "giorni": 7,
@@ -4050,6 +4037,19 @@
    "inerzia_ore": 3,
    "oblio": 0.98,
    "ritardi": true
+  },
+  {
+   "quando": "2026-12-31T21:11+01:00",
+   "giorni": 7,
+   "mae_fuzzy": 650.4,
+   "mae_mango": 660.6,
+   "mae_ml": 683.3,
+   "scelta": "previsioni del Mango",
+   "accettata": false,
+   "motivo": "non migliore del Mango",
+   "inerzia_ore": 3,
+   "oblio": 0.98,
+   "ritardi": true
   }
  ],
  "incidenze": {
@@ -4094,17 +4094,6 @@
  },
  "bravura": [
   {
-   "giorno": "2026-11-02",
-   "fonte": "ricalcolata dopo, sui soli giorni prima e con il meteo misurato",
-   "mae_fuzzy": 646.107,
-   "mae_settimana_prima": 788.097,
-   "mae_mango": 865.255,
-   "indice_vs_mango": 0.253,
-   "indice_vs_settimana_prima": 0.18,
-   "indice_vs_mango_media7": 0.253,
-   "indice_vs_settimana_prima_media7": 0.18
-  },
-  {
    "giorno": "2026-11-03",
    "fonte": "ricalcolata dopo, sui soli giorni prima e con il meteo misurato",
    "mae_fuzzy": 634.565,
@@ -4112,8 +4101,8 @@
    "mae_mango": 695.229,
    "indice_vs_mango": 0.087,
    "indice_vs_settimana_prima": 0.223,
-   "indice_vs_mango_media7": 0.17,
-   "indice_vs_settimana_prima_media7": 0.201
+   "indice_vs_mango_media7": 0.087,
+   "indice_vs_settimana_prima_media7": 0.223
   },
   {
    "giorno": "2026-11-04",
@@ -4123,8 +4112,8 @@
    "mae_mango": 766.476,
    "indice_vs_mango": 0.112,
    "indice_vs_settimana_prima": 0.154,
-   "indice_vs_mango_media7": 0.151,
-   "indice_vs_settimana_prima_media7": 0.186
+   "indice_vs_mango_media7": 0.1,
+   "indice_vs_settimana_prima_media7": 0.188
   },
   {
    "giorno": "2026-11-05",
@@ -4134,8 +4123,8 @@
    "mae_mango": 688.653,
    "indice_vs_mango": 0.054,
    "indice_vs_settimana_prima": 0.013,
-   "indice_vs_mango_media7": 0.127,
-   "indice_vs_settimana_prima_media7": 0.142
+   "indice_vs_mango_media7": 0.084,
+   "indice_vs_settimana_prima_media7": 0.13
   },
   {
    "giorno": "2026-11-06",
@@ -4145,8 +4134,8 @@
    "mae_mango": 588.291,
    "indice_vs_mango": -0.078,
    "indice_vs_settimana_prima": 0.04,
-   "indice_vs_mango_media7": 0.086,
-   "indice_vs_settimana_prima_media7": 0.122
+   "indice_vs_mango_media7": 0.044,
+   "indice_vs_settimana_prima_media7": 0.107
   },
   {
    "giorno": "2026-11-08",
@@ -4156,8 +4145,8 @@
    "mae_mango": 662.081,
    "indice_vs_mango": 0.0,
    "indice_vs_settimana_prima": 0.092,
-   "indice_vs_mango_media7": 0.071,
-   "indice_vs_settimana_prima_media7": 0.117
+   "indice_vs_mango_media7": 0.035,
+   "indice_vs_settimana_prima_media7": 0.104
   },
   {
    "giorno": "2026-11-09",
@@ -4167,8 +4156,8 @@
    "mae_mango": 638.505,
    "indice_vs_mango": 0.0,
    "indice_vs_settimana_prima": 0.207,
-   "indice_vs_mango_media7": 0.061,
-   "indice_vs_settimana_prima_media7": 0.13
+   "indice_vs_mango_media7": 0.029,
+   "indice_vs_settimana_prima_media7": 0.121
   },
   {
    "giorno": "2026-11-10",

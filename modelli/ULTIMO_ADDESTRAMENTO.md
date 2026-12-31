@@ -1,4 +1,4 @@
-# Ultimo addestramento - 31/12/2026 13:11
+# Ultimo addestramento - 31/12/2026 21:11
 
 Dati: 7941 quarti d'ora su 87 giorni (2026-09-12 - 2026-12-30).
 
@@ -13,3 +13,4 @@ Verifica con il meteo PREVISTO la sera prima (richieste del Mango) in 585 quarti
 
 Consumi per le decisioni: previsioni del Mango.
 Pompa di calore (W per grado sotto 18 C, quadrato/10, x vento/10, x sole/1000, sopra 24 C): 21.9, 19.4, 4.7, -0.0, 180.4
+Previsioni per 20270101: non accettate (non migliore del Mango).

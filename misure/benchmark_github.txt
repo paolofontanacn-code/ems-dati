@@ -1,2 +1,2 @@
-BENCHMARK totale 0.721 s  (batteria 0.001 s, ottimizzatore 0.670 s, json 0.049 s)
+BENCHMARK totale 0.657 s  (batteria 0.001 s, ottimizzatore 0.610 s, json 0.046 s)
 Lua: Lua 5.1  memoria 1028 kB
