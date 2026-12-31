@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T04:40:22+01:00",
+ "aggiornato": "2026-12-31T13:11:41+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -437,7 +437,7 @@
  "oggi": "2026-12-31",
  "piano": "2026-12-31",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 31/12/2026 03:39:43 UTC",
+  "Controllo di rete del giro su GitHub - 31/12/2026 12:10:59 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -474,9 +474,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-27 00:00:00  Giorno 20261226 chiuso: costo netto condizione 0 3.10 EUR, condizione 1 (reale) 2.02 EUR; beneficio sulla 1: C2 -0.63, C3 -1.05 EUR",
-  "2026-12-27 00:00:00  GitHub: inviati 11 file",
-  "2026-12-27 03:52:26  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-27 03:52:27  Token Huawei rinnovato.",
   "2026-12-27 03:52:29  GitHub: rigioco 2026-12-27 00:15:00 -> 2026-12-27 03:30:00 (39 letture dallo storico)",
   "2026-12-27 11:06:37  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
@@ -553,6 +550,9 @@
   "2026-12-31 04:39:58  GitHub: rigioco 2026-12-30 23:20:00 -> 2026-12-31 04:15:00 (59 letture dallo storico)",
   "2026-12-31 00:00:00  Giorno 20261230 chiuso: costo netto condizione 0 6.18 EUR, condizione 1 (reale) 6.18 EUR; beneficio sulla 1: C2 0.54, C3 0.06 EUR",
   "2026-12-31 00:00:00  GitHub: inviati 11 file",
-  "2026-12-31 04:00:00  Coefficienti da GitHub: non applicati: non accettato"
+  "2026-12-31 04:00:00  Coefficienti da GitHub: non applicati: non accettato",
+  "2026-12-31 13:11:07  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2026-12-31 13:11:07  Token Huawei rinnovato.",
+  "2026-12-31 13:11:13  GitHub: rigioco 2026-12-31 04:15:00 -> 2026-12-31 12:50:00 (103 letture dallo storico)"
  ]
 }
