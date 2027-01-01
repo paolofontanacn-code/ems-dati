@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T02:39:06+01:00",
+ "aggiornato": "2027-01-01T10:40:46+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -441,7 +441,7 @@
  "oggi": "2027-01-01",
  "piano": "2027-01-01",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 01/01/2027 01:38:22 UTC",
+  "Controllo di rete del giro su GitHub - 01/01/2027 09:40:05 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -478,10 +478,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-27 22:25:10  Token Huawei rinnovato.",
-  "2026-12-27 22:25:17  GitHub: rigioco 2026-12-27 17:35:00 -> 2026-12-27 22:05:00 (54 letture dallo storico)",
-  "2026-12-27 17:45:00  Previsioni di GitHub per 20261228 ricevute e accettate",
-  "2026-12-27 18:00:00  Piano della sera per 20261228 salvato",
   "2026-12-28 02:40:05  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-28 02:40:05  Token Huawei rinnovato.",
   "2026-12-28 02:40:14  GitHub: rigioco 2026-12-27 22:05:00 -> 2026-12-28 02:20:00 (51 letture dallo storico)",
@@ -557,6 +553,10 @@
   "2026-12-31 21:00:00  Piano della sera per 20270101 salvato",
   "2026-12-31 21:00:00  Previsioni di GitHub per 20270101 non accettate (non migliore del Mango): uso le mie",
   "2027-01-01 00:00:00  Giorno 20261231 chiuso: costo netto condizione 0 7.22 EUR, condizione 1 (reale) 7.24 EUR; beneficio sulla 1: C2 0.09, C3 0.09 EUR",
-  "2027-01-01 00:00:00  GitHub: inviati 11 file"
+  "2027-01-01 00:00:00  GitHub: inviati 11 file",
+  "2027-01-01 10:40:13  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2027-01-01 10:40:14  Token Huawei rinnovato.",
+  "2027-01-01 10:40:18  GitHub: rigioco 2027-01-01 02:15:00 -> 2027-01-01 10:20:00 (97 letture dallo storico)",
+  "2027-01-01 04:00:00  Coefficienti da GitHub: non applicati: non accettato"
  ]
 }
