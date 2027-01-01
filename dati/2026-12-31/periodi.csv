@@ -1,0 +1,3 @@
+profilo,inizio,fine,durata_min,azione,categoria,motivo,soc_inizio,soc_fine,carica_fv_kwh,carica_rete_kwh,scarica_kwh,prelievo_kwh,immissione_kwh,nord_medio,costo_medio,euro_netto
+C2,2026-12-31T00:00:00+01:00,2027-01-01T00:00:00+01:00,1440,AUTO,auto,piano -10.23 EUR fino a fine prezzi; vantaggio su AUTO 0.000 EUR,5,5,2.089708,0,1.821842,29.45395,0,0.172064,0.241541,-7.150782
+C3,2026-12-31T00:00:00+01:00,2027-01-01T00:00:00+01:00,1440,AUTO,auto,piano -11.88 EUR fino a fine prezzi; vantaggio su AUTO 0.000 EUR,5,5,2.089708,0,1.821842,29.45395,0,0.172064,0.241541,-7.150782

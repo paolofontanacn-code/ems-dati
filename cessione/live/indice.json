@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-31T21:11:51+01:00",
+ "aggiornato": "2027-01-01T02:39:53+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
- "eseguito_fino_a": "2026-12-31T20:45+01:00",
- "soc_kwh": 18.024,
+ "eseguito_fino_a": "2027-01-01T02:15+01:00",
+ "soc_kwh": 6.714,
  "modo_attuale": "terzi",
  "errore_modelli": {
   "italia_meteo_arpae_icon_2i": {
@@ -70,12 +70,12 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 0.5548,
-  "k_scenari": 1.4016,
-  "peso_lati": 0.3997,
-  "costo_cambio": 0.3263,
-  "fz_basso": 0.1459,
-  "fz_alto": 0.5134,
+  "valore_finale": 0.4917,
+  "k_scenari": 1.5364,
+  "peso_lati": 0.3974,
+  "costo_cambio": 0.2709,
+  "fz_basso": 0.2061,
+  "fz_alto": 0.5676,
   "fz_scarica": 1.5
  },
  "parametri": {
