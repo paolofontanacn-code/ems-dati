@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T07:00:24+01:00",
+ "aggiornato": "2027-01-02T14:31:29+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -445,7 +445,7 @@
  "oggi": "2027-01-02",
  "piano": "2027-01-02",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 02/01/2027 05:59:25 UTC",
+  "Controllo di rete del giro su GitHub - 02/01/2027 13:30:36 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -482,12 +482,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-29 04:38:29  Token Huawei rinnovato.",
-  "2026-12-29 04:38:40  GitHub: rigioco 2026-12-28 21:25:00 -> 2026-12-29 04:15:00 (82 letture dallo storico)",
-  "2026-12-28 21:30:00  Previsioni di GitHub per 20261229 non accettate (non migliore del Mango): uso le mie",
-  "2026-12-29 00:00:00  Giorno 20261228 chiuso: costo netto condizione 0 6.13 EUR, condizione 1 (reale) 5.95 EUR; beneficio sulla 1: C2 -0.76, C3 0.05 EUR",
-  "2026-12-29 00:00:00  GitHub: inviati 11 file",
-  "2026-12-29 04:00:00  Coefficienti da GitHub: non applicati: non accettato",
   "2026-12-29 13:22:43  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-29 13:22:44  Token Huawei rinnovato.",
   "2026-12-29 13:22:48  GitHub: rigioco 2026-12-29 04:15:00 -> 2026-12-29 13:00:00 (105 letture dallo storico)",
@@ -561,6 +555,12 @@
   "2027-01-02 06:59:37  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2027-01-02 06:59:38  Token Huawei rinnovato.",
   "2027-01-02 06:59:42  GitHub: rigioco 2027-01-02 00:45:00 -> 2027-01-02 06:35:00 (70 letture dallo storico)",
-  "2027-01-02 04:00:00  Coefficienti da GitHub: applicati, 384 valori di profilo"
+  "2027-01-02 04:00:00  Coefficienti da GitHub: applicati, 384 valori di profilo",
+  "2027-01-02 14:30:43  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2027-01-02 14:30:44  Token Huawei rinnovato.",
+  "2027-01-02 14:30:49  GitHub: rigioco 2027-01-02 06:35:00 -> 2027-01-02 14:10:00 (91 letture dallo storico)",
+  "2027-01-02 13:30:00  Prezzi GME del 20270103 salvati: 24 ore, NORD da 0.1252 a 0.1905 EUR/kWh, con quarti d'ora",
+  "2027-01-02 13:30:00  Richiesta delle previsioni di 20270103 inviata a GitHub",
+  "2027-01-02 14:00:00  GitHub: inviati 2 file"
  ]
 }
