@@ -1,8 +1,8 @@
 {
- "aggiornato": "2027-01-02T01:07:00+01:00",
+ "aggiornato": "2027-01-02T07:01:40+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
- "eseguito_fino_a": "2027-01-02T00:45+01:00",
+ "eseguito_fino_a": "2027-01-02T06:30+01:00",
  "soc_kwh": 0.421,
  "modo_attuale": "terzi",
  "errore_modelli": {
@@ -70,13 +70,13 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 0.6982,
-  "k_scenari": 1.5091,
-  "peso_lati": 0.3555,
-  "costo_cambio": 0.0103,
-  "fz_basso": 0.2952,
-  "fz_alto": 0.5183,
-  "fz_scarica": 1.2264
+  "valore_finale": 0.4459,
+  "k_scenari": 1.953,
+  "peso_lati": 0.45,
+  "costo_cambio": 0.0,
+  "fz_basso": 0.3497,
+  "fz_alto": 0.4849,
+  "fz_scarica": 1.4183
  },
  "parametri": {
   "p_impianto_kw": 20.0,
@@ -96,12 +96,12 @@
   ],
   "inverter_fonte": "misurato dal Mango (ultimo valore)",
   "eta_carica": [
-   0.9678,
+   0.9675,
    null,
    null
   ],
   "eta_scarica": [
-   0.8905,
+   0.8912,
    null,
    null
   ],

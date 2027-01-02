@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T01:06:07+01:00",
+ "aggiornato": "2027-01-02T07:00:24+01:00",
  "giorni": [
   {
    "g": "2026-09-15",
@@ -445,7 +445,7 @@
  "oggi": "2027-01-02",
  "piano": "2027-01-02",
  "diagnosi_rete": [
-  "Controllo di rete del giro su GitHub - 02/01/2027 00:05:22 UTC",
+  "Controllo di rete del giro su GitHub - 02/01/2027 05:59:25 UTC",
   "oauth2.fusionsolar.huawei.com",
   "  DNS di GitHub:    NON TROVATO [Errno -5] No address associated with hostname",
   "  DNS Google:       NON TROVATO ",
@@ -482,10 +482,6 @@
   "202610"
  ],
  "registro": [
-  "2026-12-28 13:30:00  Richiesta delle previsioni di 20261229 inviata a GitHub",
-  "2026-12-28 14:00:00  GitHub: inviati 2 file",
-  "2026-12-28 21:00:00  Piano della sera per 20261229 salvato",
-  "2026-12-29 04:38:28  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
   "2026-12-29 04:38:29  Token Huawei rinnovato.",
   "2026-12-29 04:38:40  GitHub: rigioco 2026-12-28 21:25:00 -> 2026-12-29 04:15:00 (82 letture dallo storico)",
   "2026-12-28 21:30:00  Previsioni di GitHub per 20261229 non accettate (non migliore del Mango): uso le mie",
@@ -561,6 +557,10 @@
   "2027-01-01 19:00:00  Previsioni di GitHub per 20270102 non accettate (non migliore del Mango): uso le mie",
   "2027-01-01 19:15:00  Piano della sera per 20270102 salvato",
   "2027-01-02 00:00:00  Giorno 20270101 chiuso: costo netto condizione 0 6.61 EUR, condizione 1 (reale) 6.29 EUR; beneficio sulla 1: C2 0.01, C3 0.01 EUR",
-  "2027-01-02 00:00:00  GitHub: inviati 11 file"
+  "2027-01-02 00:00:00  GitHub: inviati 11 file",
+  "2027-01-02 06:59:37  Rinnovo token Huawei: oauth2.fusionsolar.huawei.com non trovato nel DNS, provo subito con l'indirizzo 80.158.45.213",
+  "2027-01-02 06:59:38  Token Huawei rinnovato.",
+  "2027-01-02 06:59:42  GitHub: rigioco 2027-01-02 00:45:00 -> 2027-01-02 06:35:00 (70 letture dallo storico)",
+  "2027-01-02 04:00:00  Coefficienti da GitHub: applicati, 384 valori di profilo"
  ]
 }
