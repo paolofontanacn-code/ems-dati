@@ -1,9 +1,9 @@
 {
- "aggiornato": "2027-01-01T19:09:31+01:00",
+ "aggiornato": "2027-01-02T01:07:00+01:00",
  "revisione": "R11",
  "inizio": "2026-10-23T22:00+02:00",
- "eseguito_fino_a": "2027-01-01T18:45+01:00",
- "soc_kwh": 23.092,
+ "eseguito_fino_a": "2027-01-02T00:45+01:00",
+ "soc_kwh": 0.421,
  "modo_attuale": "terzi",
  "errore_modelli": {
   "italia_meteo_arpae_icon_2i": {
@@ -70,13 +70,13 @@
   "ecmwf_ifs025"
  ],
  "theta": {
-  "valore_finale": 0.5127,
-  "k_scenari": 1.6238,
-  "peso_lati": 0.4003,
-  "costo_cambio": 0.2709,
-  "fz_basso": 0.2266,
-  "fz_alto": 0.5496,
-  "fz_scarica": 1.5
+  "valore_finale": 0.6982,
+  "k_scenari": 1.5091,
+  "peso_lati": 0.3555,
+  "costo_cambio": 0.0103,
+  "fz_basso": 0.2952,
+  "fz_alto": 0.5183,
+  "fz_scarica": 1.2264
  },
  "parametri": {
   "p_impianto_kw": 20.0,
